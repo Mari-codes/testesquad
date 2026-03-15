@@ -6,6 +6,20 @@
 
 - [Português (Brasil)](./docs/README.pt-BR.md)
 
+## Screenshots
+
+### Desktop - Earth (Overview)
+
+![Desktop Preview](./src/assets/screenshots/desktop-preview.png)
+
+### Surface Geology & Responsive Views
+
+|               Tablet - Internal Structure               |              Mobile - Navigation Menu               |                    Geology Detail                     |
+| :-----------------------------------------------------: | :-------------------------------------------------: | :---------------------------------------------------: |
+| ![Tablet](./src/assets/screenshots/tablet-internal.png) | ![Mobile](./src/assets/screenshots/mobile-menu.png) | ![Geology](./src/assets/screenshots/geology-view.png) |
+
+---
+
 **The Planets** is a responsive web application built with **React + Vite**, **TypeScript**, and **Sass**. It provides an immersive journey through our solar system, featuring a clean 2D aesthetic for planet data overlaid on a dynamic, high-performance **Canvas background**.
 
 Check out the project running here: [The Planets on Vercel](https://mari-planets.vercel.app/earth)
@@ -77,6 +91,7 @@ Instead of hardcoding colors for each planet, I used a Sass `@each` map. This al
    ```bash
    yarn install
    ```
+--- 
 
 ## Running the Project
 
@@ -89,15 +104,3 @@ or
 ```bash
 yarn dev
 ```
-
-## Screenshots
-
-### Desktop - Earth (Overview)
-
-![Desktop Preview](./src/assets/screenshots/desktop-preview.png)
-
-### Surface Geology & Responsive Views
-
-|               Tablet - Internal Structure               |              Mobile - Navigation Menu               |                    Geology Detail                     |
-| :-----------------------------------------------------: | :-------------------------------------------------: | :---------------------------------------------------: |
-| ![Tablet](./src/assets/screenshots/tablet-internal.png) | ![Mobile](./src/assets/screenshots/mobile-menu.png) | ![Geology](./src/assets/screenshots/geology-view.png) |

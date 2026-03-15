@@ -4,7 +4,21 @@
 
 ## Leia em outros idiomas
 
-- [Português (Brasil)](./docs/README.pt-BR.md)
+- [English](../README.md)
+
+## Screenshots
+
+### Visão Desktop - Terra (Visão Geral)
+
+![Desktop Preview](../src/assets/screenshots/desktop-preview.png)
+
+### Geologia da Superfície e Visões Responsivas
+
+|                Tablet - Estrutura Interna                |              Mobile - Menu de Navegação              |                  Detalhe de Geologia                   |
+| :------------------------------------------------------: | :--------------------------------------------------: | :----------------------------------------------------: |
+| ![Tablet](../src/assets/screenshots/tablet-internal.png) | ![Mobile](../src/assets/screenshots/mobile-menu.png) | ![Geology](../src/assets/screenshots/geology-view.png) |
+
+---
 
 **The Planets** é uma aplicação web responsiva construída com **React + Vite**, **TypeScript** e **Sass**. Ela oferece uma experiência imersiva pelo nosso sistema solar, com uma estética 2D limpa para exibição dos dados dos planetas, sobre um **background em Canvas** dinâmico e de alta performance.
 
@@ -90,19 +104,3 @@ ou
 ```bash
 yarn dev
 ```
-
-## Screenshots
-
----
-
-## Screenshots
-
-### Visão Desktop - Terra (Visão Geral)
-
-![Desktop Preview](../src/assets/screenshots/desktop-preview.png)
-
-### Geologia da Superfície e Visões Responsivas
-
-|                Tablet - Estrutura Interna                |              Mobile - Menu de Navegação              |                  Detalhe de Geologia                   |
-| :------------------------------------------------------: | :--------------------------------------------------: | :----------------------------------------------------: |
-| ![Tablet](../src/assets/screenshots/tablet-internal.png) | ![Mobile](../src/assets/screenshots/mobile-menu.png) | ![Geology](../src/assets/screenshots/geology-view.png) |
